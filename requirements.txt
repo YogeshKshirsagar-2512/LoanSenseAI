@@ -1,0 +1,8 @@
+# Core notebook dependencies (unpinned — verified imports from LoanApprovalSystem.ipynb)
+# Pin exact versions with `pip freeze` after testing in your local Python environment.
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+jupyter
